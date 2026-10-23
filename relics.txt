@@ -29,6 +29,7 @@ Neo Y2
 Axi A21
 Axi A22
 Axi C12
+Axi C13
 Axi D6
 Axi P10
 Axi S8
