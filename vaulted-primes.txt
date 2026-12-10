@@ -2,44 +2,35 @@ Acceltra
 Afuris
 Akarius
 Akbolto
-Akjagara
 Akmagnus
 Aksomati
 Akstiletto
 Akvasto
-Ankyros
-Ash
 Astilla
 Atlas
 Ballistica
 Banshee
 Baruuk
 Baza
-Bo
-Boar
-Boltor
-Carrier
+Cedo
 Chroma
 Cobra & Crane
 Corinth
 Corvas
-Dakra
 Destreza
 Dethcube
 Dual Kamas
 Dual Keres
-Ember
+Dual Zoren
 Epitaph
 Equinox
 Euphona
 Fragor
-Frost
 Fulmin
 Galatine
 Gara
 Garuda
 Gauss
-Glaive
 Gram
 Grendel
 Guandao
@@ -57,13 +48,10 @@ Knell
 Kogake
 Kronen
 Larkspur
-Latron
+Lavos
 Limbo
-Loki
-Mag
 Magnus
 Masseter
-Mesa
 Mirage
 Nagantaka
 Nami Skyla
@@ -73,10 +61,8 @@ Nezha
 Nidus
 Nikana
 Ninkondi
-Nova
 Oberon
 Octavia
-Odonata
 Okina
 Pandero
 Pangolin
@@ -85,18 +71,13 @@ Phantasma
 Protea
 Pyrana
 Quassus
-Reaper
-Redeemer
 Revenant
-Rhino
 Rubico
 Saryn
 Scourge
 Sevagoth
 Shade
-Sicarus
 Silva & Aegis
-Soma
 Spira
 Stradavar
 Strun
@@ -110,15 +91,11 @@ Tipedo
 Titania
 Trinity
 Trumna
-Vasto
 Vauban
-Vectis
 Velox
 Volnus
-Volt
 Wisp
 Wukong
-Wyrm
 Xaku
 Zakti
 Zephyr
